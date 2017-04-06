@@ -6,7 +6,15 @@
 
 Kurssi(t) suoritetaan hyväksytty/hylätty merkinnällä toteuttamalla vain jompikumpi tai molemmat projektit. Oman projektin aiheen saa itse päättää, mutta siinä täytyy käyttää pääosin projektin teknologiaa (joko React tai Node.js).  
 
-:warning: **Kurssilla vaaditaan kohtalaisia JavaScript taitoja, eikä sen aikana käydä läpi mitään JavaScriptiin itseensä liittyviä asioita. Jos et osaa yhtään JavaScriptiä, kurssin työmäärä on todella suuri. Kurssi suoriteen myös erittäin itsenäisesti ja resursseja täytyy pystyä etsimään itse (hyödyllisiä resursseja toki jaetaan jossain määrin).**
+:warning: **Kursseilla vaaditaan kohtalaisia JavaScript taitoja, eikä sen aikana käydä läpi mitään JavaScriptiin itseensä liittyviä asioita. Jos et osaa yhtään JavaScriptiä, kurssien työmäärä on todella suuri. Kurssit suoriteen myös erittäin itsenäisesti ja resursseja täytyy pystyä etsimään itse (hyödyllisiä resursseja toki jaetaan jossain määrin).**
+
+:mega: **Kursseilla on yhteinen [Telegram](https://telegram.org/) keskustelualue, joka löytyy [täältä](https://t.me/reactnodejs). Keskustelualueelle voi kysyä kysymyksiä Reactiin ja Nodeen liittyen ja vastata muiden opiskelijoiden kysymyksiin. Ohjaajan nikki on kaltsoon.**
+
+## Ohjaajan yhteystiedot
+
+* Nimi: Kalle Ilves
+* Telegram: kaltsoon
+* Email: kalle.ilves[at]helsinki.fi
 
 ## Aikataulu
 
