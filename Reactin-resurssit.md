@@ -5,9 +5,24 @@
 3. Tutustu [Create React App](https://github.com/facebookincubator/create-react-app) generaattoriin ja asenna se. Jos olet kokenut kehäkettu, niin voit myös lähteä tyhjästä (avainsanat Googletusta varten ovat mm. "Webpack" ja "Babel"). Webpackiin ja Babeliin kannattaa tutustua pintapuolisesti vaikka käyttäisikin Create React Appia.
 4. Tee aluksi jotain pientä Reactin kanssa ja ala sen jälkeen miettimään, mikä rooli Reactilla voisi olla omassa projektissasi.
 5. Tee ensimmäinen testi, joka testaa mitä tahansa (katso alempaa vinkkejä testaamiseen). Kannattaa myös kokeilla [Travista](https://travis-ci.org/) tässä vaiheessa.
-6. Julkaise sovelluksesi esim. [GitHub pagesissa](https://pages.github.com/) kautta.
-   * Helpointa on luoda tätä varten oma repositorio `GITHUB_KÄYTTÄJÄTUNNUS.github.io` ja lisätä se remoteksi projektiisi suorittamalla `git remote add production https://github.com/GITHUB_KÄYTTÄJÄTUNNUS/GITHUB_KÄYTTÄJÄTUNNUS.github.io.git`.
-   * Voit nyt pushata haluamasi muutokset GitHub Pagesiin suorittamalla `git push production master`. Muutokset tulisi tulla voimaan pian osoitteeseen `https://GITHUB_KÄYTTÄJÄNNUS.github.io`.
+6. Julkaise sovelluksesi esim. [Firebasen](https://firebase.google.com/docs/hosting/quickstart) kautta.
+   * Create React App rakentaa julkaisuvalmiin version sovelluksestasi, kun suoritat komennon `npm run build`. Komennon suorittamisen jälkeen kaikki tarvittavat tiedostot löytyvät `build` kansiosta. Suorita `npm run build` komento aina ennen kuin julkaiset sovelluksesi.
+   * [Kirjaudu Firebaseen](https://console.firebase.google.com/) ja luo sinne uusi projekti.
+   * Asenna Firebasen CLI: `npm install -g firebase-tools`.
+   * Luo projektisi juureen `firebase.json`-tiedosto (tai lisää olemassa olevaan tiedostoon) ja lisää sinne seuraava kohta:
+```json
+{
+  "hosting": {
+    "public": "build",
+    "ignore": [
+      "firebase.json",
+      "**/node_modules/**"
+    ]
+  }
+}
+```
+   * Suorita `firebase deploy`. Joudut ehkä valitsemaan projektisi komennon yhteydessä.
+   * Tämän jälkeen voit julkaista sovelluksesi milloin haluat suorittamalla komennon `npm run build && firebase deploy`.
 
 ## Homma hallussa! Mitä seuraavaksi?
 
