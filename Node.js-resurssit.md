@@ -9,6 +9,8 @@ Tässä on lyhyt johdatus web-palvelin-sovelluksen aloittamiseen. Node.js taipuu
 
 ## Homma hallussa! Mitä seuraavaksi?
 
+Nämä kannattaa tsekata (:exclamation:= erityisen hyödyllinen):
+
 * Tietokanta: [Sequelize](http://sequelize.com) on hyvä ORM PostgreSQL ja MySQL tietokannoille. MongoDB:lle hyvä abkstraktio on [Mongoose](http://mongoosejs.com/)❗️ 
 * Testaaminen: [Ava](https://github.com/avajs/ava), tai [Mocha](https://mochajs.org/) testien suoritusympäristönä ja oman sovelluksen API:n testaamiseen [supertest](https://github.com/visionmedia/supertest). Kun joudut luomaa stubeja, mockeja, spyita, niin [Sinon](http://sinonjs.org/) on hyvä valinta❗️   
 * Hyvän koodin kirjoittaminen: [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)❗️
