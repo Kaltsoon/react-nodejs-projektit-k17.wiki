@@ -37,8 +37,7 @@ Kurssit kestävät kaksi viikkoa ja niiden aikataulut ovat samat (yhteinen aloit
    * Kirjoita testejä(!) Testaaminen on kivaa, kun työkalut ovat oikeat. Mitään testikattavuusvaatimuksia ei ole, mutta **on tärkeää, että opit mitä kannattaa testata ja miten**.
    * Käytä mielellään [CI](https://en.wikipedia.org/wiki/Continuous_integration)-palvelinta (kuten [Travis](https://travis-ci.org/)) testiesi suorittamiseen. Miksi? Jokaisen toiminallisuuden lisäämisen yhteydessä haluat varmistaa, ettei sen integroiminen riko mitään muuta osaa sovellustasi. Testien suorittaminen manuaalisesti ennen jokaisen commitin pushaamista on mahdoton ajatus. Jos sovellusta kehittää useampi henkilö, CI-palvelin on käytännössä välttämättömyys, joten siihen kannattaa tutustua jo nyt. 
    * Julkaise projektisi, mieluiten niin usein kuin mahdollista ([Continuous Delivery](https://en.wikipedia.org/wiki/Continuous_delivery))
-      * Jos toteutat pelkän React sovelluksen (ei palvelinpuolen toteusta), niin [GitHub Pages](https://pages.github.com/) on yksi varteenotettava julkaisualusta. 
-      * Jos toteutat Node.js sovelluksen (joka yksinään, tai React sovelluksen kera), niin [Heroku](https://devcenter.heroku.com/articles/getting-started-with-nodejs#introduction) on yksi hyvä vaihtoehto.
+      * Yksi varteenotettava julkaisualusta on [Now](https://zeit.co/now).
       * **Julkaise sovelluksesi "From day one"**. Sovelluksestasi ei ole hirveästi iloa, jos se on käytettävissä vain omalla koneellasi.
    * Tutustu [React](https://github.com/Kaltsoon/react-nodejs-projektit-k17/wiki/React-resurssit) ja/tai [Node.js](https://github.com/Kaltsoon/react-nodejs-projektit-k17/wiki/Node.js-resurssit) resursseihin, riippuen minkä/mitkä projektit aiot tehdä.    
 3. Palauta projektisi kurssin deadlineen mennessä [tämän lomakkeen](https://docs.google.com/forms/d/e/1FAIpQLSchdQ0SzBoBHR3XETaS7dajE0n8oL_L1uMTogk5QfS0zP9X4Q/viewform?usp=sf_link) kautta :package:
