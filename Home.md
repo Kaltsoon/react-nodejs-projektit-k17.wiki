@@ -20,4 +20,5 @@ Lorem ipsum dolor sit amet
       * Jos toteutat pelkän React sovelluksen (ei palvelinpuolen toteusta), niin [GitHub Pages](https://pages.github.com/) on yksi varteenotettava julkaisualusta. 
       * Jos toteutat Node.js sovelluksen (joka yksinään, tai React sovelluksen kera), niin [Heroku](https://devcenter.heroku.com/articles/getting-started-with-nodejs#introduction) on yksi hyvä vaihtoehto.
       * **Julkaise sovelluksesi "From day one"**. Sovelluksestasi ei ole hirveästi iloa, jos se on käytettävissä vain omalla koneellasi.
-  * Palauta projektisi kurssin deadlineen mennessä [tämän lomakkeen](https://docs.google.com/forms/d/e/1FAIpQLSchdQ0SzBoBHR3XETaS7dajE0n8oL_L1uMTogk5QfS0zP9X4Q/viewform?usp=sf_link) kautta :package:
+   * Tutustu [React](https://github.com/Kaltsoon/react-nodejs-projektit-k17/wiki/React-resurssit) ja/tai [Node.js](https://github.com/Kaltsoon/react-nodejs-projektit-k17/wiki/Node.js-resurssit) resursseihin, riippuen minkä/mitkä projektit aiot tehdä.    
+3. Palauta projektisi kurssin deadlineen mennessä [tämän lomakkeen](https://docs.google.com/forms/d/e/1FAIpQLSchdQ0SzBoBHR3XETaS7dajE0n8oL_L1uMTogk5QfS0zP9X4Q/viewform?usp=sf_link) kautta :package:
