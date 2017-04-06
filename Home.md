@@ -18,6 +18,8 @@ Kurssi(t) suoritetaan hyväksytty/hylätty merkinnällä toteuttamalla vain jomp
 
 ## Aikataulu
 
+Kurssit kestävät kaksi viikkoa ja niiden aikataulut ovat samat (yhteinen aloitusluento ja yhteinen ohjaustuokio).
+
 * Aloitusluento: TBA
 * Ohjaustuokio: TBA
 * Projektin palautuksen deadline: TBA (koskee molempia projekteja)
