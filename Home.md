@@ -4,6 +4,8 @@
 
 [Node.js](https://nodejs.org/en/) on Chromen V8 JavaScript moottorin päälle rakennettu asynkroninen ja tapahtumapohjainen suoritusympäristö. Node suunniteltiin skaalautuvien verkkosovelluskehittämiseen ja soveltuu erittäin hyvin mm. web-palvelinohjelmiston toteuttamiseen, vaihtoehdoksi esim. Rubylle ja Javalle. Noden pakettiekosysteemi [npm](https://www.npmjs.com/) on laajin avoimen lähdekoodin kirjastojen ekosysteemi.
 
+Kurssi(t) suoritetaan hyväksytty/hylätty merkinnällä toteuttamalla vain jompikumpi tai molemmat projektit. Oman projektin aiheen saa itse päättää, mutta siinä täytyy käyttää pääosin projektin teknologiaa (joko React tai Node.js).  
+
 :warning: **Kurssilla vaaditaan kohtalaisia JavaScript taitoja, eikä sen aikana käydä läpi mitään JavaScriptiin itseensä liittyviä asioita. Jos et osaa yhtään JavaScriptiä, kurssin työmäärä on todella suuri. Kurssi suoriteen myös erittäin itsenäisesti ja resursseja täytyy pystyä etsimään itse (hyödyllisiä resursseja toki jaetaan jossain määrin).**
 
 ## Aikataulu
@@ -14,7 +16,7 @@
 
 ## Suorittaminen
 
-1. Luo projektillesi [GitHub](https://github.com) repositorio :house_with_garden:. Lisä repositorioosi `README.md` tiedosto, jossa kuvailet lyhyesti, mistä projektissasi on kyse ja annat lyhyet asennusohjeet (esim. "Lataa tämän repositorion lähdekoodi, suorita `npm install` ja sen jälkeen `npm start`"). Kerro asennusohjeissa myös, miten projektisi testit suoritetaan (esim. "Suorita testit suorittamalla `npm test`").
+1. Luo projektillesi [GitHub](https://github.com) repositorio :house_with_garden:. Lisä repositorioosi `README.md` tiedosto, jossa kuvailet lyhyesti, mistä projektissasi on kyse ja annat lyhyet asennus- ja käynnistysohjeet (esim. "Lataa tämän repositorion lähdekoodi, suorita `npm install` ja sen jälkeen `npm start`"). Kerro asennusohjeissa myös, miten projektisi testit suoritetaan (esim. "Suorita testit suorittamalla `npm test`").
 
 2. Toteuta unelmiesi projekti 🦄 ✨ 
    * **Älä aloita liian kunnianhimoisesta projektista** ("aion tehdä Facebookin")! Aloita perustoiminallisuuksista ja rakenna sen ympärille toiminallisuutta kurssin aikarajan puitteissa ([Walking Skeleton](http://alistair.cockburn.us/Walking+skeleton)).
