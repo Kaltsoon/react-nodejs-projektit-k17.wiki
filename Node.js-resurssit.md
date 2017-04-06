@@ -1,6 +1,6 @@
 ## Miten pääsen alkuun?
 
-Tässä on lyhyt johdatus web-palvelinsovelluksen aloittamiseen. Node.js taipuu kuitenkin moneen, kuten vaikkapa peleihin. Muihin sovelluksiin joudut kuitenkin etsimään oppaita muualta (pahoittelut).
+Tässä on lyhyt johdatus web-palvelinsovelluksen aloittamiseen. Node.js taipuu kuitenkin moneen, kuten vaikkapa peleihin. Muihin sovelluksiin joudut kuitenkin etsimään oppaita muualta (pahoittelut siitä).
 
 1. Asenna [Node.js](https://nodejs.org/en/).
 2. Tutustu [Express](https://expressjs.com/) sovelluskehykseen.
