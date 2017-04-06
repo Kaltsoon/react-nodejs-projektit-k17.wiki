@@ -1,1 +1,9 @@
-Welcome to the react-nodejs-projektit-k17 wiki!
+Lorem ipsum dolor sit amet
+
+## Aikataulu
+
+Lorem ipsum dolor sit amet
+
+## Suorittaminen
+
+Lorem ipsum dolor sit amet
