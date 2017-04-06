@@ -1,9 +1,9 @@
 Lorem ipsum dolor sit amet
 
-## Aikataulu
+## Aikataulu 📆 
 
 Lorem ipsum dolor sit amet
 
-## Suorittaminen
+## Suorittaminen :robot:
 
 Lorem ipsum dolor sit amet
