@@ -11,3 +11,6 @@ Riippuu täysin projektissa, Googlettamalla löytyy vaikka mitä JavaScript maai
 
 * Sovelluksen tilanhallinta: [Redux](http://redux.js.org/)❗️ 
 * Testaaminen: [Ava](https://github.com/avajs/ava), tai [Jest](https://facebook.github.io/jest/) testien suoritusympäristönä ja React komponenttien testaamiseen [Enzyme](https://github.com/airbnb/enzyme). Selaimen DOM-renderöinnin ja muiden ominaisuuksien simuloimiseen kannattaa käyttää [jsdom](https://github.com/tmpvar/jsdom):ia [browser-env](https://github.com/lukechilds/browser-env):in kanssa. Kun joudut luomaa stubeja, mockeja, spyita, niin [Sinon](http://sinonjs.org/) on hyvä valinta❗️   
+* Hyvän koodin kirjoittaminen: [Airbnb React/JSX Style Guide](https://github.com/airbnb/javascript/tree/master/react)❗️
+* Mahtavia React resursseja: [Awesome React](https://github.com/enaqx/awesome-react)
+* Nätit käyttöliittymät: [reactstrap](https://reactstrap.github.io/) ja [React Toolbox](http://react-toolbox.com/#/) 
