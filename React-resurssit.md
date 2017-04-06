@@ -4,6 +4,10 @@
 2. Ota ensiaskeleet Reactiin [täällä](https://facebook.github.io/react/docs/hello-world.html). 
 3. Tutustu [Create React App](https://github.com/facebookincubator/create-react-app) generaattoriin ja asenna se. Jos olet kokenut kehäkettu, niin voit myös lähteä tyhjästä (avainsanat Googletusta varten ovat mm. "Webpack" ja "Babel"). Webpackiin ja Babeliin kannattaa tutustua pintapuolisesti vaikka käyttäisikin Create React Appia.
 4. Tee aluksi jotain pientä Reactin kanssa ja ala sen jälkeen miettimään, mikä rooli Reactilla voisi olla omassa projektissasi.
+5. Tee ensimmäinen testi, joka testaa mitä tahansa (katso alempaa vinkkejä testaamiseen). Kannattaa myös kokeilla [Travista](https://travis-ci.org/) tässä vaiheessa.
+6. Julkaise sovelluksesi esim. [GitHub pagesissa](https://pages.github.com/) kautta.
+   * Helpointa on luoda tätä varten oma repositorio `GITHUB_KÄYTTÄJÄTUNNUS.github.io` ja lisätä se remoteksi projektiisi suorittamalla `git remote add production https://github.com/GITHUB_KÄYTTÄJÄTUNNUS/GITHUB_KÄYTTÄJÄTUNNUS.github.io.git`.
+   * Voit nyt pushata haluamasi muutokset GitHub Pagesiin suorittamalla `git push production master`. Muutokset tulisi tulla voimaan pian osoitteeseen `https://GITHUB_KÄYTTÄJÄNNUS.github.io`.
 
 ## Homma hallussa! Mitä seuraavaksi?
 
