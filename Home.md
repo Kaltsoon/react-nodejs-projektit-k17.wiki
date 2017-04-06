@@ -1,4 +1,10 @@
-Lorem ipsum dolor sit amet
+# React ja Node.js Ohjelmointiprojektit
+
+[React](https://facebook.github.io/react/) on Facebookin kehittämä JavaScript kirjasto interaktiivisten käyttöliittymien toteuttamiseen. Se on saavuttanut suuren suosion kehittäjien keskuudessa mm. yksinkertaisen ja joustavan komponenttirajapinnan, tehokkuuden vuoksi. Reactissa kaikki käyttöliittymäelementit ovat **komponentteja**: kirjautumislomake, navigaatipalkki, jne. Komponentit voivat sisältää toisia komponentteja muodostaen komponenttihierarkian. Komponentin päätehtävä on esittää dataa, jonka se saa sen vanhemmalta ja välittää tapahtumia (esim. painikkeen painallus komponentissa) sen vanhemmalle. Komponenttien visuaalinen esitys kuvataan usein Reactissa HTML:llää muistuttavalla **JSX** syntaksilla.
+
+[Node.js](https://nodejs.org/en/) on Chromen V8 JavaScript moottorin päälle rakennettu asynkroninen ja tapahtumapohjainen suoritusympäristö. Node suunniteltiin skaalautuvien verkkosovelluskehittämiseen ja soveltuu erittäin hyvin mm. web-palvelinohjelmiston toteuttamiseen, vaihtoehdoksi esim. Rubylle ja Javalle. Noden pakettiekosysteemi [npm](https://www.npmjs.com/) on laajin avoimen lähdekoodin kirjastojen ekosysteemi.
+
+:warning: **Kurssilla vaaditaan kohtalaisia JavaScript taitoja, eikä sen aikana käydä läpi mitään JavaScriptiin itseensä liittyviä asioita. Jos et osaa yhtään JavaScriptiä, kurssin työmäärä on todella suuri. Kurssi suoriteen myös erittäin itsenäisesti ja resursseja täytyy pystyä etsimään itse (hyödyllisiä resursseja toki jaetaan jossain määrin).**
 
 ## Aikataulu
 
