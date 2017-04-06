@@ -1,4 +1,4 @@
-# React ja Node.js ohjelmointiprojektit
+# React- ja Node.js-ohjelmointiprojektit
 
 [React](https://facebook.github.io/react/) on Facebookin kehittämä JavaScript kirjasto interaktiivisten käyttöliittymien toteuttamiseen. Se on saavuttanut suuren suosion kehittäjien keskuudessa mm. yksinkertaisen ja joustavan komponenttirajapinnan, tehokkuuden vuoksi. Reactissa kaikki käyttöliittymäelementit ovat **komponentteja**: kirjautumislomake, navigaatipalkki, jne. Komponentit voivat sisältää toisia komponentteja muodostaen komponenttihierarkian. Komponentin päätehtävä on esittää dataa, jonka se saa sen vanhemmalta ja välittää tapahtumia (esim. painikkeen painallus komponentissa) sen vanhemmalle. Komponenttien visuaalinen esitys kuvataan usein Reactissa HTML:llää muistuttavalla **JSX** syntaksilla.
 
