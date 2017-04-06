@@ -2,7 +2,9 @@ Lorem ipsum dolor sit amet
 
 ## Aikataulu
 
-Lorem ipsum dolor sit amet
+* Aloitusluento: TBA
+* Ohjaustuokio: TBA
+* Projektin palautuksen deadline: TBA (koskee molempia projekteja)
 
 ## Suorittaminen
 
