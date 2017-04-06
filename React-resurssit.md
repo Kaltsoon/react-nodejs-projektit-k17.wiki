@@ -7,7 +7,7 @@
 
 ## Homma hallussa! Mitä seuraavaksi?
 
-Riippuu täysin projektissa, Googlettamalla löytyy vaikka mitä JavaScript maailmasta. Jos etsit valmiita kirjastoja, [npm](https://www.npmjs.com/) on paikka josta kannattaa etsiä. Tässä kuitenkin lista kirjastoja, manuaaleja ja työkaluja, joista voi olla hyötyä (:exclamation: = erityisen hyödyllinen).
+Riippuu täysin projektissa, Googlettamalla löytyy vaikka mitä JavaScript maailmasta. Jos etsit valmiita kirjastoja, [npm](https://www.npmjs.com/) on paikka josta kannattaa etsiä. Tässä kuitenkin lista kirjastoja, manuaaleja ja työkaluja, joista voi olla hyötyä (:exclamation:= erityisen hyödyllinen).
 
 * Sovelluksen tilanhallinta: [Redux](http://redux.js.org/)❗️ 
 * Testaaminen: [Ava](https://github.com/avajs/ava), tai [Jest](https://facebook.github.io/jest/) testien suoritusympäristönä ja React komponenttien testaamiseen [Enzyme](https://github.com/airbnb/enzyme). Selaimen DOM-renderöinnin ja muiden ominaisuuksien simuloimiseen kannattaa käyttää [jsdom](https://github.com/tmpvar/jsdom):ia [browser-env](https://github.com/lukechilds/browser-env):in kanssa. Kun joudut luomaa stubeja, mockeja, spyita, niin [Sinon](http://sinonjs.org/) on hyvä valinta❗️   
