@@ -4,7 +4,7 @@
 
 [Node.js](https://nodejs.org/en/) on Chromen V8 JavaScript moottorin päälle rakennettu asynkroninen ja tapahtumapohjainen suoritusympäristö. Node suunniteltiin skaalautuvien verkkosovelluskehittämiseen ja soveltuu erittäin hyvin mm. web-palvelinohjelmiston toteuttamiseen, vaihtoehdoksi esim. Rubylle ja Javalle. Noden pakettiekosysteemi [npm](https://www.npmjs.com/) on laajin avoimen lähdekoodin kirjastojen ekosysteemi. Nodea on hypetetty viime vuosina todella paljon ja osittain syystäkin. Vaikka Node häviää raa'assa laskentatehossa esim. Javalle, soveltuu se hyvin sovelluksiin, jotka voivat hyödyntää sen ei-blokkaavia I/O-operaatioita.
 
-Kurssi(t) suoritetaan hyväksytty/hylätty merkinnällä toteuttamalla vain jompikumpi tai molemmat projektit. Oman projektin aiheen saa itse päättää, mutta siinä täytyy käyttää pääosin projektin teknologiaa (joko React tai Node.js).  
+Kurssi(t) suoritetaan hyväksytty/hylätty merkinnällä toteuttamalla vain jompikumpi tai molemmat projektit. **Kummastakin kurssista voi saada maksimissaan viisi opintopistettä**. **Ansaitut opintopisteet määräytyvät projekteihin käytettyjen työtuntien perusteella, niin että n. 15 työtuntia vastaa aina yhtä opintopistettä**. Oman projektin aiheen saa itse päättää, mutta siinä täytyy käyttää pääosin projektin teknologiaa (siis joko React tai Node.js).  
 
 :warning: **Kursseilla vaaditaan kohtalaisia JavaScript taitoja, eikä sen aikana käydä läpi mitään JavaScriptiin itseensä liittyviä asioita. Jos et osaa yhtään JavaScriptiä, kurssien työmäärä on todella suuri. Kurssit suoriteen myös erittäin itsenäisesti ja resursseja täytyy pystyä etsimään itse (hyödyllisiä resursseja toki jaetaan jossain määrin).**
 
