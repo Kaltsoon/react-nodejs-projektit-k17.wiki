@@ -13,4 +13,4 @@ Tässä on lyhyt johdatus web-palvelin-sovelluksen aloittamiseen. Node.js taipuu
 * Testaaminen: [Ava](https://github.com/avajs/ava), tai [Mocha](https://mochajs.org/) testien suoritusympäristönä ja oman sovelluksen API:n testaamiseen [supertest](https://github.com/visionmedia/supertest). Kun joudut luomaa stubeja, mockeja, spyita, niin [Sinon](http://sinonjs.org/) on hyvä valinta❗️   
 * Hyvän koodin kirjoittaminen: [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)❗️
 * Vaihtoehto Expressille: [Hapi](https://hapijs.com/).
-* Reaaliaikaiset sovellukset (esim. chatit) Websockettien avulla: [Socket.io](https://socket.io/).
+* Reaaliaikaiset sovellukset (esim. chatit) websockettien avulla: [Socket.io](https://socket.io/).
