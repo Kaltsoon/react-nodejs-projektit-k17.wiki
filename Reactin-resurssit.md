@@ -1,7 +1,7 @@
 ## Miten pääsen alkuun?
 
 1. Asenna [Node.js](https://nodejs.org/en/)
-2. Ota ensiaskeleet Reactiin [täällä](https://facebook.github.io/react/docs/hello-world.html). 
+2. Ota ensiaskeleet Reactiin [täällä](https://facebook.github.io/react/docs/hello-world.html). Myös [tämä](https://reacttraining.com/online/react-fundamentals) React trainingin opas kannattaa kurkata.
 3. Tutustu [Create React App](https://github.com/facebookincubator/create-react-app) generaattoriin ja asenna se. Jos olet kokenut kehäkettu, niin voit myös lähteä tyhjästä (avainsanat Googletusta varten ovat mm. "Webpack" ja "Babel"). Webpackiin ja Babeliin kannattaa tutustua pintapuolisesti vaikka käyttäisikin Create React Appia.
 4. Tee aluksi jotain pientä Reactin kanssa ja ala sen jälkeen miettimään, mikä rooli Reactilla voisi olla omassa projektissasi.
 5. Tee ensimmäinen testi, joka testaa mitä tahansa (katso alempaa vinkkejä testaamiseen). Kannattaa myös kokeilla [Travista](https://travis-ci.org/) tässä vaiheessa.
