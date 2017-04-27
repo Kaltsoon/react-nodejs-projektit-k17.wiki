@@ -20,9 +20,9 @@ Kurssi(t) suoritetaan hyväksytty/hylätty merkinnällä toteuttamalla vain jomp
 
 Kurssit kestävät kaksi viikkoa ja niiden aikataulut ovat samat (yhteinen aloitusluento ja yhteinen ohjaustuokio).
 
-* Aloitusluento: TBA
-* Ohjaustuokio: TBA
-* Projektin palautuksen deadline: TBA (koskee molempia projekteja)
+* Aloitusluento: 8.5. klo 16-18 luokassa D122
+* Ohjaustuokio: B221 12.5. klo 14-16 (paikka TBA) 
+* Projektin palautuksen deadline: 21.5. klo 23:59 (koskee molempia projekteja). Katso palautustapa "Suorittaminen"-osiosta alapuolelta
 
 ## Suorittaminen
 
