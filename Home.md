@@ -8,7 +8,7 @@ Kurssi(t) suoritetaan hyväksytty/hylätty merkinnällä toteuttamalla vain jomp
 
 :warning: **Kursseilla vaaditaan kohtalaisia JavaScript taitoja, eikä sen aikana käydä läpi mitään JavaScriptiin itseensä liittyviä asioita. Jos et osaa yhtään JavaScriptiä, kurssien työmäärä on todella suuri. Kurssit suoriteen myös erittäin itsenäisesti ja resursseja täytyy pystyä etsimään itse (hyödyllisiä resursseja toki jaetaan jossain määrin).**
 
-:mega: **Kursseilla on yhteinen [Telegram](https://telegram.org/) keskustelualue, joka löytyy [täältä](https://t.me/reactnodejs). Keskustelualueelle voi kysyä kysymyksiä Reactiin ja Nodeen liittyen ja vastata muiden opiskelijoiden kysymyksiin. Ohjaajan nikki on kaltsoon.**
+:mega: **Kursseilla on yhteinen [Telegram](https://telegram.org/) keskustelualue, joka löytyy [täältä](https://t.me/joinchat/AAAAAELqEtpB36A8KkYo_Q). Keskustelualueelle voi kysyä kysymyksiä Reactiin ja Nodeen liittyen ja vastata muiden opiskelijoiden kysymyksiin. Ohjaajan nikki on kaltsoon.**
 
 ## Ohjaajan yhteystiedot
 
