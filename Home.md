@@ -21,7 +21,7 @@ Kurssi(t) suoritetaan hyväksytty/hylätty merkinnällä toteuttamalla vain jomp
 Kurssit kestävät kaksi viikkoa ja niiden aikataulut ovat samat (yhteinen aloitusluento ja yhteinen ohjaustuokio).
 
 * Aloitusluento: 8.5. klo 16-18 luokassa D122
-  * [Täältä](https://docs.google.com/presentation/d/1Ub9hfh4eJJx2pC3yjwcGrjhsXPrb_C8iUY7dRRM9oP8/edit?usp=sharing) lötyy aloitusluennon diat
+  * [Täältä](https://docs.google.com/presentation/d/1Ub9hfh4eJJx2pC3yjwcGrjhsXPrb_C8iUY7dRRM9oP8/edit?usp=sharing) löytyy aloitusluennon diat
 * Ohjaustuokio: 12.5. klo 14-16 luokassa B221
 * Projektin palautuksen deadline: 21.5. klo 23:59 (koskee molempia projekteja). Katso palautustapa "Suorittaminen"-osiosta alapuolelta
 
